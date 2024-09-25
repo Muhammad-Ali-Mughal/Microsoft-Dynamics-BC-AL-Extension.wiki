@@ -1,4 +1,4 @@
-# Start Building Basic Microsoft Dynamics BC AL Extension
+# Tables in Microsoft Dynamics BC AL Extension
 Let's start building the first extension of Microsoft Dynamics Business Central in Application Language. There are some prerequisites for this:
 * Knowledge of basic AL syntax
 * Microsoft Business Central access (On-prem/cloud sandbox)
