@@ -64,3 +64,70 @@ This property requires true and false statement which defines where the page is 
 This is also a boolean type property and defines whether a new record can be inserted in a table or not.
 ### DeleteAllowed
 This is also a boolean type property and defines whether a new record can be deleted in a table or not.
+
+## How to Define Parts in a Page
+Parts are usually defined in card page rather than list pages. ListPart and CardPart are defined inside area of the layout. These can be defined in any area (Content/Factboxes). Syntax of defining these is below:
+```AL
+page 50101 "Cronus Course Card Page"
+{
+    PageType = Card;
+    ApplicationArea = All;
+    UsageCategory = Administration;
+    SourceTable = "CRONUS Course";
+
+
+    layout
+    {
+        area(Content)
+        {
+            group("My Group Name")
+            {
+                Caption = 'Group';
+                field(Code; Rec.Code)
+                {
+                    ApplicationArea = All;
+
+                }
+                field(Name; Rec.Name)
+                {
+                    ApplicationArea = All;
+
+                }
+                field(Email; Rec.Email)
+                {
+                    ApplicationArea = All;
+
+                }
+
+                field("Post Code"; Rec."Post Code")
+                {
+                    ApplicationArea = All;
+                    Importance = Additional;
+                }
+            part(Content_Listpart; "Cronus Course ListPart")
+            {
+                Caption = 'ListPart';
+                ApplicationArea = All;
+            }
+
+
+        }
+        area(FactBoxes)
+        {
+            part(Factbox_cardpart; "Cronus Course CardPart")
+            {
+                Caption = 'Code';
+                ApplicationArea = All;
+            }
+            part(Factbox2_cardpart; "Cronus Course CardPart")
+            {
+                Caption = 'Fact Box 2';
+                ApplicationArea = All;
+            }
+
+        }
+
+
+    }
+}
+
