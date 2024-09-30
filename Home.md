@@ -1,1 +1,1 @@
-Welcome to the Microsoft-Dynamics-BC-AL-Extension wiki!
+# Journey of Becoming Microsoft Dynamics BC AL Developer
