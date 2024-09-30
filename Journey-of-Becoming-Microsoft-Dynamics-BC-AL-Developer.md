@@ -1,0 +1,2 @@
+# Introduction
+Being a final year student in Bachelor of Information Technology, I've started working as a Microsoft Dynamics Business Central Intern. I've started my work on an On Premises Virtual Machine having BC. I started working with basic Application Language syntax and then jumped to the construction of pages and tables in BC. I'm writing this Wiki as a documentation of my first practice BC extension. I'll be writing all of the concepts I'm learning.
